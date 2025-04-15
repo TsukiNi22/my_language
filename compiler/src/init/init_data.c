@@ -37,5 +37,8 @@ int init_data(compiler_t *data)
     // Init global data used in every sub part
     if (init_global(data) == KO)
         return err_prog(UNDEF_ERR, KO, ERR_INFO);
+    // Init option var used in flag init
+    if (init_option(data) == KO)
+        return err_prog(UNDEF_ERR, KO, ERR_INFO);
     return OK;
 }
