@@ -8,7 +8,7 @@
  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝
 
 Edition:
-##  15/04/2025 by Tsukini
+##  17/04/2025 by Tsukini
 
 File Name:
 ##  init_option.c
@@ -36,7 +36,8 @@ int init_option(compiler_t *data)
         return err_prog(PTR_ERR, KO, ERR_INFO);
 
     // Set to default value
-    data->errors = false; // Sho errors at the end
+    data->tok_dump = false; // Show tokens at the end
+    data->errors = false; // Show errors at the end
     data->binary = NULL; // Ouput binary name
     return OK;
 }
