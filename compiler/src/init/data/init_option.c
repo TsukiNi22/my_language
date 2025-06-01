@@ -38,6 +38,8 @@ int init_option(compiler_t *data)
     // Set to default value
     data->tok_dump = false; // Show tokens at the end
     data->adv_dump = false; // Show advencement
+    data->actual_adv = 0;
+    data->total_adv = 0;
     data->errors = false; // Show errors at the end
     data->binary = BINARY_NAME; // Ouput binary name
 
