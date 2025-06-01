@@ -8,7 +8,7 @@
  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝
 
 Edition:
-##  30/05/2025 by Tsukini
+##  01/06/2025 by Tsukini
 
 File Name:
 ##  init_option.c
@@ -37,6 +37,7 @@ int init_option(compiler_t *data)
 
     // Set to default value
     data->tok_dump = false; // Show tokens at the end
+    data->adv_dump = false; // Show advencement
     data->errors = false; // Show errors at the end
     data->binary = BINARY_NAME; // Ouput binary name
 
@@ -44,5 +45,6 @@ int init_option(compiler_t *data)
     data->d_binary = false;
     data->d_errors = false;
     data->d_tok_dump = false;
+    data->d_adv_dump = false;
     return OK;
 }
