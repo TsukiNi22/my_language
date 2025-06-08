@@ -54,6 +54,9 @@ typedef struct tokens_type_s {
 //----------------------------------------------------------------//
 /* PROTOTYPE */
 
+/* parser */
+int parser(compiler_t *data); // Error: KO
+
 /* detection */
 bool is_value(compiler_t *data, array_t *tokens, size_t start, size_t end); // Error: false
 
